@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+weights/*.pth
+checkpoints/
+outputs/
+img_out/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local data, never committed
+/test.jpg
+data/VOCdevkit/VOC2012/JPEGImages/
+data/VOCdevkit/VOC2012/SegmentationClass/
+data/VOCdevkit/VOC2012/ImageSets/
+data/VOCdevkit/VOC2012/image_mask_pairs.txt
